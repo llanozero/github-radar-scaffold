@@ -1,0 +1,43 @@
+name: 02 - Isolated Module Pipeline
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["01 - GitHub Monitor & LLM Filter"]
+    types: [completed]
+
+jobs:
+  # 每个开源能力模块运行在独立容器中，互不污染依赖，仅通过标准 JSON Artifact 交接数据
+  module_mcp_ready_filter:
+    runs-on: ubuntu-latest
+    container:
+      image: python:3.12-slim
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run isolated example module
+        run: |
+          python modules/example_module/run.py \
+            --input data/latest.json \
+            --output artifacts/mcp_ready.json
+
+      - name: Upload module output artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mcp-ready-output
+          path: artifacts/mcp_ready.json
+
+  # 下游聚合或第二个独立容器模块示例
+  aggregate_results:
+    needs: [module_mcp_ready_filter]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download module output
+        uses: actions/download-artifact@v4
+        with:
+          name: mcp-ready-output
+          path: artifacts/
+
+      - name: Inspect standardized JSON handoff
+        run: cat artifacts/mcp_ready.json

@@ -1,0 +1,48 @@
+# GitHub 情报源与过滤配置
+sources:
+  trending:
+    enabled: true
+    since: "daily"          # daily | weekly | monthly
+    languages:
+      - ""                  # 空字符串表示全语言总榜
+      - "python"
+      - "typescript"
+  search_api:
+    enabled: true
+    queries:
+      - "mcp server stars:>100"
+      - "ai agent framework stars:>300"
+    pushed_within_days: 14
+    per_query_limit: 15
+
+# 前置硬规则粗筛（在调用 LLM 之前过滤噪声，控制 Token 成本）
+prefilter:
+  min_stars: 80
+  exclude_forks: true
+  # 允许的许可证（空列表表示不限制）；GPL/AGPL 传染性协议可放入 denylist
+  denied_licenses:
+    - "AGPL-3.0"
+    - "GPL-3.0"
+    - "GPL-2.0"
+  exclude_keywords:
+    - "awesome-list"
+    - "interview"
+    - "leetcode"
+  # 每次运行最多送入 LLM 深度剖析的候选仓库数
+  max_items_to_llm: 12
+  # 读取 README 的最大字符数，防止单仓库消耗过多 Token
+  max_readme_chars: 4000
+
+# LLM 语义过滤与结构化评分配置
+llm_filter:
+  min_score: 7              # 1-10 分，低于该分数的仓库不进入最终精选列表
+  focus_criteria: |
+    1. 架构解耦清晰，具备 CLI / HTTP API / MCP Server 或独立库封装潜力；
+    2. 维护活跃，非纯文档合集、非套壳 Demo；
+    3. 适合作为个人自动化系统或 Agent 工具链的独立积木模块。
+
+# 输出配置（GitHub Pages 静态站点 + Agent 友好的 feed.json / llms.txt）
+output:
+  site_title: "GitHub 开源雷达精选"
+  max_latest_items: 30
+  seen_ttl_days: 90         # 已分析仓库在 seen.json 中保留天数
