@@ -1,1 +1,87 @@
-{}
+{
+  "0x0funky/agent-sprite-forge": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "HeyPuter/everything": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "NVIDIA/warp": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "Panniantong/Agent-Reach": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "Thysrael/Horizon": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "agegr/pi-web": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "future-agi/future-agi": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "google-gemini/demolab": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "google/or-tools": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "lusor-ai/lusor": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "microsoft/graphrag": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "openai/whisper": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "opendatalab/MinerU": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "sergebulaev/linkedin-skills": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  }
+}
