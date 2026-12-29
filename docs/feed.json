@@ -1,8 +1,152 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
   "title": "GitHub 开源雷达精选",
-  "date_modified": "2026-12-28T05:25:08Z",
+  "date_modified": "2026-12-29T07:35:22Z",
   "items": [
+    {
+      "id": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "title": "[7/10] thisnick/agent-wechat (4346★)",
+      "content_text": "Open source WeChat client alternative for desktop, CLI, API  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "Rust",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "title": "[7/10] BitterSecurity/Decepticon (28834★)",
+      "content_text": "Autonomous Hacking Agent for Red Team | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "Jakeschincariol/youtube-agent-skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "title": "[7/10] Jakeschincariol/youtube-agent-skill (12336★)",
+      "content_text": "Eleven Claude skills that run a YouTube channel: scripts off | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "goldmansachs/gs-quant",
+      "url": "https://github.com/goldmansachs/gs-quant",
+      "title": "[7/10] goldmansachs/gs-quant (15268★)",
+      "content_text": "Python toolkit for quantitative finance | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "title": "[7/10] OpenBMB/VoxCPM (45712★)",
+      "content_text": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "title": "[7/10] thesysdev/openui (28235★)",
+      "content_text": "The Open Standard for Generative UI | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "title": "[7/10] anhao/ai-pose-gallery-zh (12849★)",
+      "content_text": "Open-source AI Character Reference Workbench & ComfyUI Plugi | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "title": "[7/10] heygen-com/hyperframes (115872★)",
+      "content_text": "Open-source AI video editor: edit your footage, create and r | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "title": "[7/10] tashfeenahmed/freellmapi (70204★)",
+      "content_text": "10.1 billion tokens per month. 87 free LLM providers. 1,313  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "iptv-org/iptv",
+      "url": "https://github.com/iptv-org/iptv",
+      "title": "[7/10] iptv-org/iptv (147919★)",
+      "content_text": "Collection of publicly available IPTV channels from all over | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "Unlicense",
+        "trending"
+      ]
+    },
+    {
+      "id": "Marker-Inc-Korea/AutoRAG",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "title": "[7/10] Marker-Inc-Korea/AutoRAG (6265★)",
+      "content_text": "Local RAG that overfits to your files, emails & chats via on | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "title": "[7/10] garrytan/gbrain (34964★)",
+      "content_text": "Garry's Opinionated OpenClaw/Hermes Agent Brain | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-29T07:35:14Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
     {
       "id": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",

@@ -1,5 +1,89 @@
 # GitHub 开源雷达精选
-Updated: 2026-12-28T05:25:08Z
+Updated: 2026-12-29T07:35:22Z
+
+## thisnick/agent-wechat (7/10 | 4346★ | Rust | MIT)
+- URL: https://github.com/thisnick/agent-wechat
+- 摘要: Open source WeChat client alternative for desktop, CLI, API 
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## BitterSecurity/Decepticon (7/10 | 28834★ | Python | Apache-2.0)
+- URL: https://github.com/BitterSecurity/Decepticon
+- 摘要: Autonomous Hacking Agent for Red Team
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## Jakeschincariol/youtube-agent-skill (7/10 | 12336★ | Python | MIT)
+- URL: https://github.com/Jakeschincariol/youtube-agent-skill
+- 摘要: Eleven Claude skills that run a YouTube channel: scripts off
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## goldmansachs/gs-quant (7/10 | 15268★ | Python | Apache-2.0)
+- URL: https://github.com/goldmansachs/gs-quant
+- 摘要: Python toolkit for quantitative finance
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## OpenBMB/VoxCPM (7/10 | 45712★ | Python | Apache-2.0)
+- URL: https://github.com/OpenBMB/VoxCPM
+- 摘要: VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## thesysdev/openui (7/10 | 28235★ | TypeScript | MIT)
+- URL: https://github.com/thesysdev/openui
+- 摘要: The Open Standard for Generative UI
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## anhao/ai-pose-gallery-zh (7/10 | 12849★ | TypeScript | MIT)
+- URL: https://github.com/anhao/ai-pose-gallery-zh
+- 摘要: Open-source AI Character Reference Workbench & ComfyUI Plugi
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## heygen-com/hyperframes (7/10 | 115872★ | TypeScript | Apache-2.0)
+- URL: https://github.com/heygen-com/hyperframes
+- 摘要: Open-source AI video editor: edit your footage, create and r
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## tashfeenahmed/freellmapi (7/10 | 70204★ | TypeScript | MIT)
+- URL: https://github.com/tashfeenahmed/freellmapi
+- 摘要: 10.1 billion tokens per month. 87 free LLM providers. 1,313 
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## iptv-org/iptv (7/10 | 147919★ | TypeScript | Unlicense)
+- URL: https://github.com/iptv-org/iptv
+- 摘要: Collection of publicly available IPTV channels from all over
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Unlicense
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## Marker-Inc-Korea/AutoRAG (7/10 | 6265★ | TypeScript | Apache-2.0)
+- URL: https://github.com/Marker-Inc-Korea/AutoRAG
+- 摘要: Local RAG that overfits to your files, emails & chats via on
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## garrytan/gbrain (7/10 | 34964★ | TypeScript | MIT)
+- URL: https://github.com/garrytan/gbrain
+- 摘要: Garry's Opinionated OpenClaw/Hermes Agent Brain
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
 
 ## Thysrael/Horizon (7/10 | 21503★ | Python | MIT)
 - URL: https://github.com/Thysrael/Horizon

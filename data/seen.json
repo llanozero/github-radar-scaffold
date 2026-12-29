@@ -4,9 +4,33 @@
     "score": 7,
     "status": "evaluated"
   },
+  "BitterSecurity/Decepticon": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "DenisSergeevitch/ex-ussr-kinship-research": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 5,
+    "status": "evaluated"
+  },
   "HeyPuter/everything": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 5,
+    "status": "evaluated"
+  },
+  "HeyPuter/puter": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "status": "prefiltered"
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
     "status": "evaluated"
   },
   "NVIDIA/warp": {
@@ -14,10 +38,19 @@
     "score": 7,
     "status": "evaluated"
   },
+  "OpenBMB/VoxCPM": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "Panniantong/Agent-Reach": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 7,
     "status": "evaluated"
+  },
+  "SimplifyJobs/Summer2027-Internships": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "status": "prefiltered"
   },
   "Thysrael/Horizon": {
     "last_seen": "2026-12-28T05:24:58Z",
@@ -29,8 +62,23 @@
     "score": 7,
     "status": "evaluated"
   },
+  "anhao/ai-pose-gallery-zh": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "future-agi/future-agi": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "garrytan/gbrain": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "goldmansachs/gs-quant": {
+    "last_seen": "2026-12-29T07:35:14Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -42,6 +90,16 @@
   "google/or-tools": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 5,
+    "status": "evaluated"
+  },
+  "heygen-com/hyperframes": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "iptv-org/iptv": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
     "status": "evaluated"
   },
   "kalil0321/reverse-api-engineer": {
@@ -76,6 +134,21 @@
   },
   "sergebulaev/linkedin-skills": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "tashfeenahmed/freellmapi": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "thesysdev/openui": {
+    "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "thisnick/agent-wechat": {
+    "last_seen": "2026-12-29T07:35:14Z",
     "score": 7,
     "status": "evaluated"
   },
