@@ -1,5 +1,89 @@
 # GitHub 开源雷达精选
-Updated: 2026-12-29T07:35:22Z
+Updated: 2026-12-30T07:03:20Z
+
+## shinyobjectz/raea (7/10 | 8297★ | TypeScript | Unknown)
+- URL: https://github.com/shinyobjectz/raea
+- 摘要: Render Anything Engine: tell your AI what to make. Videos, m
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## infiniflow/ragflow (7/10 | 96855★ | Go | Apache-2.0)
+- URL: https://github.com/infiniflow/ragflow
+- 摘要: RAGFlow is an agent-native database: a Retrieval-Augmented G
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## mattpocock/skills (7/10 | 361305★ | Shell | MIT)
+- URL: https://github.com/mattpocock/skills
+- 摘要: Skills for Real Engineers. Straight from my .agents director
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## pbakaus/impeccable (7/10 | 133285★ | Rust | Apache-2.0)
+- URL: https://github.com/pbakaus/impeccable
+- 摘要: The design vocabulary for your coding agent. Steer with poli
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## NousResearch/hermes-agent (7/10 | 277719★ | Python | Unknown)
+- URL: https://github.com/NousResearch/hermes-agent
+- 摘要: The agent that grows with you
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## bytedance/deer-flow (7/10 | 87579★ | Python | MIT)
+- URL: https://github.com/bytedance/deer-flow
+- 摘要: An open-source long-horizon SuperAgent harness that research
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## Alishahryar1/free-claude-code (7/10 | 82814★ | Python | Unknown)
+- URL: https://github.com/Alishahryar1/free-claude-code
+- 摘要: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## google/langextract (7/10 | 40123★ | Python | Apache-2.0)
+- URL: https://github.com/google/langextract
+- 摘要: A Python library for extracting structured information from 
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## usestrix/strix (7/10 | 83324★ | Python | Apache-2.0)
+- URL: https://github.com/usestrix/strix
+- 摘要: Open-source AI penetration testing tool to find and fix your
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## ComposioHQ/awesome-claude-skills (7/10 | 82483★ | Python | Unknown)
+- URL: https://github.com/ComposioHQ/awesome-claude-skills
+- 摘要: A curated list of awesome Claude Skills, resources, and tool
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## 0x4m4/hexstrike-ai (7/10 | 17356★ | Python | MIT)
+- URL: https://github.com/0x4m4/hexstrike-ai
+- 摘要: HexStrike AI MCP Agents is an advanced MCP server that lets 
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## MiniMax-AI/minimax-code (7/10 | 4498★ | TypeScript | MIT)
+- URL: https://github.com/MiniMax-AI/minimax-code
+- 摘要: MiniMax Code: Delivering Intelligence Under Cost and Attenti
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
 
 ## thisnick/agent-wechat (7/10 | 4346★ | Rust | MIT)
 - URL: https://github.com/thisnick/agent-wechat
@@ -123,48 +207,6 @@ Updated: 2026-12-29T07:35:22Z
 ## yushui2022/Moltskin-Browser (7/10 | 1341★ | Python | MIT)
 - URL: https://github.com/yushui2022/Moltskin-Browser
 - 摘要: Open-source anti-detect fingerprint browser built on patched
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## agegr/pi-web (7/10 | 9615★ | TypeScript | MIT)
-- URL: https://github.com/agegr/pi-web
-- 摘要: Web UI for the pi coding agent
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## lusor-ai/lusor (7/10 | 1954★ | TypeScript | MIT)
-- URL: https://github.com/lusor-ai/lusor
-- 摘要: Bring agents to mobile. Deploy real iPhones and Android devi
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## NVIDIA/warp (7/10 | 8203★ | Python | Apache-2.0)
-- URL: https://github.com/NVIDIA/warp
-- 摘要: A Python framework for GPU-accelerated simulation, robotics,
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: Apache-2.0
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## future-agi/future-agi (7/10 | 7069★ | Python | Apache-2.0)
-- URL: https://github.com/future-agi/future-agi
-- 摘要: Open-source, end-to-end platform for evaluating, observing, 
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: Apache-2.0
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## kalil0321/reverse-api-engineer (7/10 | 14103★ | Python | MIT)
-- URL: https://github.com/kalil0321/reverse-api-engineer
-- 摘要: Reverse engineer any website into a typed API client. Works 
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## nextlevelbuilder/ui-ux-pro-max-skill (7/10 | 174010★ | Python | MIT)
-- URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- 摘要: An AI skill that provides design intelligence for building p
 - 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
 - MCP/API 就绪: 是 | 协议风险: MIT
 - 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。

@@ -1,8 +1,148 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
   "title": "GitHub 开源雷达精选",
-  "date_modified": "2026-12-29T07:35:22Z",
+  "date_modified": "2026-12-30T07:03:20Z",
   "items": [
+    {
+      "id": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "title": "[7/10] shinyobjectz/raea (8297★)",
+      "content_text": "Render Anything Engine: tell your AI what to make. Videos, m | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "TypeScript",
+        "trending"
+      ]
+    },
+    {
+      "id": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "title": "[7/10] infiniflow/ragflow (96855★)",
+      "content_text": "RAGFlow is an agent-native database: a Retrieval-Augmented G | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Go",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "title": "[7/10] mattpocock/skills (361305★)",
+      "content_text": "Skills for Real Engineers. Straight from my .agents director | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Shell",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "title": "[7/10] pbakaus/impeccable (133285★)",
+      "content_text": "The design vocabulary for your coding agent. Steer with poli | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Rust",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "title": "[7/10] NousResearch/hermes-agent (277719★)",
+      "content_text": "The agent that grows with you | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "trending"
+      ]
+    },
+    {
+      "id": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "title": "[7/10] bytedance/deer-flow (87579★)",
+      "content_text": "An open-source long-horizon SuperAgent harness that research | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "title": "[7/10] Alishahryar1/free-claude-code (82814★)",
+      "content_text": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "trending"
+      ]
+    },
+    {
+      "id": "google/langextract",
+      "url": "https://github.com/google/langextract",
+      "title": "[7/10] google/langextract (40123★)",
+      "content_text": "A Python library for extracting structured information from  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "title": "[7/10] usestrix/strix (83324★)",
+      "content_text": "Open-source AI penetration testing tool to find and fix your | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "title": "[7/10] ComposioHQ/awesome-claude-skills (82483★)",
+      "content_text": "A curated list of awesome Claude Skills, resources, and tool | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "trending"
+      ]
+    },
+    {
+      "id": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "title": "[7/10] 0x4m4/hexstrike-ai (17356★)",
+      "content_text": "HexStrike AI MCP Agents is an advanced MCP server that lets  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "title": "[7/10] MiniMax-AI/minimax-code (4498★)",
+      "content_text": "MiniMax Code: Delivering Intelligence Under Cost and Attenti | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2026-12-30T07:03:14Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
     {
       "id": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
@@ -212,78 +352,6 @@
       "url": "https://github.com/yushui2022/Moltskin-Browser",
       "title": "[7/10] yushui2022/Moltskin-Browser (1341★)",
       "content_text": "Open-source anti-detect fingerprint browser built on patched | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-28T05:24:58Z",
-      "tags": [
-        "Python",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "agegr/pi-web",
-      "url": "https://github.com/agegr/pi-web",
-      "title": "[7/10] agegr/pi-web (9615★)",
-      "content_text": "Web UI for the pi coding agent | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-28T05:24:58Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "lusor-ai/lusor",
-      "url": "https://github.com/lusor-ai/lusor",
-      "title": "[7/10] lusor-ai/lusor (1954★)",
-      "content_text": "Bring agents to mobile. Deploy real iPhones and Android devi | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-28T05:24:58Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "title": "[7/10] NVIDIA/warp (8203★)",
-      "content_text": "A Python framework for GPU-accelerated simulation, robotics, | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-28T05:24:58Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "title": "[7/10] future-agi/future-agi (7069★)",
-      "content_text": "Open-source, end-to-end platform for evaluating, observing,  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-28T05:24:58Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "title": "[7/10] kalil0321/reverse-api-engineer (14103★)",
-      "content_text": "Reverse engineer any website into a typed API client. Works  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-28T05:24:58Z",
-      "tags": [
-        "Python",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "title": "[7/10] nextlevelbuilder/ui-ux-pro-max-skill (174010★)",
-      "content_text": "An AI skill that provides design intelligence for building p | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
       "date_published": "2026-12-28T05:24:58Z",
       "tags": [
         "Python",

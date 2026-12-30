@@ -4,8 +4,23 @@
     "score": 7,
     "status": "evaluated"
   },
+  "0x4m4/hexstrike-ai": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "Alishahryar1/free-claude-code": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "BitterSecurity/Decepticon": {
     "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "ComposioHQ/awesome-claude-skills": {
+    "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -33,8 +48,23 @@
     "score": 7,
     "status": "evaluated"
   },
+  "MatthewPDingle/GTOpen": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "MiniMax-AI/minimax-code": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "NVIDIA/warp": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "NousResearch/hermes-agent": {
+    "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -67,6 +97,11 @@
     "score": 7,
     "status": "evaluated"
   },
+  "bytedance/deer-flow": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "future-agi/future-agi": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 7,
@@ -87,6 +122,11 @@
     "score": 7,
     "status": "evaluated"
   },
+  "google/langextract": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "google/or-tools": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 5,
@@ -94,6 +134,11 @@
   },
   "heygen-com/hyperframes": {
     "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "infiniflow/ragflow": {
+    "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -109,6 +154,11 @@
   },
   "lusor-ai/lusor": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "mattpocock/skills": {
+    "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -132,8 +182,18 @@
     "score": 5,
     "status": "evaluated"
   },
+  "pbakaus/impeccable": {
+    "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "sergebulaev/linkedin-skills": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "shinyobjectz/raea": {
+    "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -149,6 +209,11 @@
   },
   "thisnick/agent-wechat": {
     "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "usestrix/strix": {
+    "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
   },
