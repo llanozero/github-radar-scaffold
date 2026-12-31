@@ -24,6 +24,11 @@
     "score": 7,
     "status": "evaluated"
   },
+  "CopilotKit/OpenBot": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "last_seen": "2026-12-29T07:35:14Z",
     "score": 5,
@@ -55,6 +60,11 @@
   },
   "MiniMax-AI/minimax-code": {
     "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "NVIDIA/SkillSpector": {
+    "last_seen": "2026-12-31T07:07:02Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -101,6 +111,29 @@
     "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
     "status": "evaluated"
+  },
+  "coreyhaines31/marketingskills": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "cursor/plugins": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "earthtojake/text-to-cad": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "firecrawl/firecrawl": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "status": "prefiltered"
+  },
+  "flyhero/antumi": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "status": "prefiltered"
   },
   "future-agi/future-agi": {
     "last_seen": "2026-12-28T05:24:58Z",
@@ -167,8 +200,23 @@
     "score": 5,
     "status": "evaluated"
   },
+  "morluto/rea": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "motiondivision/motion": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "obra/superpowers": {
+    "last_seen": "2026-12-31T07:07:02Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -185,6 +233,20 @@
   "pbakaus/impeccable": {
     "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
+    "status": "evaluated"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "status": "prefiltered"
+  },
+  "psf/black": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 5,
+    "status": "evaluated"
+  },
+  "rlaope/oh-my-hermes": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 5,
     "status": "evaluated"
   },
   "sergebulaev/linkedin-skills": {
@@ -212,8 +274,28 @@
     "score": 7,
     "status": "evaluated"
   },
+  "togg53192-cmd/jailbreaks": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "tradermonty/claude-trading-skills": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "unslothai/unsloth": {
+    "last_seen": "2026-12-31T07:07:02Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "usestrix/strix": {
     "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "vercel-labs/skills": {
+    "last_seen": "2026-12-31T07:07:02Z",
     "score": 7,
     "status": "evaluated"
   },
