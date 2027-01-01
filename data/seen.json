@@ -9,9 +9,19 @@
     "score": 7,
     "status": "evaluated"
   },
+  "Akkudoktor-EOS/EOS": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 5,
+    "status": "evaluated"
+  },
   "Alishahryar1/free-claude-code": {
     "last_seen": "2026-12-30T07:03:14Z",
     "score": 7,
+    "status": "evaluated"
+  },
+  "Bennettxai/FounderOS": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 5,
     "status": "evaluated"
   },
   "BitterSecurity/Decepticon": {
@@ -34,6 +44,10 @@
     "score": 5,
     "status": "evaluated"
   },
+  "EthanYoQ/Pagekin": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "status": "prefiltered"
+  },
   "HeyPuter/everything": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 5,
@@ -45,6 +59,15 @@
   },
   "Jakeschincariol/youtube-agent-skill": {
     "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "KeygraphHQ/shannon": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "status": "prefiltered"
+  },
+  "MakazhanAlpamys/Soup": {
+    "last_seen": "2027-01-01T07:29:40Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -78,6 +101,11 @@
     "score": 7,
     "status": "evaluated"
   },
+  "OpenBMB/MiniCPM-o": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "OpenBMB/VoxCPM": {
     "last_seen": "2026-12-29T07:35:14Z",
     "score": 7,
@@ -97,6 +125,11 @@
     "score": 7,
     "status": "evaluated"
   },
+  "ZhuLinsen/daily_stock_analysis": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "agegr/pi-web": {
     "last_seen": "2026-12-28T05:24:58Z",
     "score": 7,
@@ -109,6 +142,11 @@
   },
   "bytedance/deer-flow": {
     "last_seen": "2026-12-30T07:03:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "cloudflare/kitesurf": {
+    "last_seen": "2027-01-01T07:29:40Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -165,8 +203,23 @@
     "score": 5,
     "status": "evaluated"
   },
+  "hatchet-dev/hatchet": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "headroomlabs-ai/headroom": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "heygen-com/hyperframes": {
     "last_seen": "2026-12-29T07:35:14Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "huggingface/speech-to-speech": {
+    "last_seen": "2027-01-01T07:29:40Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -182,6 +235,11 @@
   },
   "kalil0321/reverse-api-engineer": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "l0ng-ai/openidea": {
+    "last_seen": "2027-01-01T07:29:40Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -210,8 +268,23 @@
     "score": 7,
     "status": "evaluated"
   },
+  "mvanhorn/last30days-skill": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "last_seen": "2026-12-28T05:24:58Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "nexu-io/openmotion": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
+  "nocobase/nocobase": {
+    "last_seen": "2027-01-01T07:29:40Z",
     "score": 7,
     "status": "evaluated"
   },
@@ -259,6 +332,11 @@
     "score": 7,
     "status": "evaluated"
   },
+  "soxoj/maigret": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 7,
+    "status": "evaluated"
+  },
   "tashfeenahmed/freellmapi": {
     "last_seen": "2026-12-29T07:35:14Z",
     "score": 7,
@@ -297,6 +375,11 @@
   "vercel-labs/skills": {
     "last_seen": "2026-12-31T07:07:02Z",
     "score": 7,
+    "status": "evaluated"
+  },
+  "withastro/astro": {
+    "last_seen": "2027-01-01T07:29:40Z",
+    "score": 5,
     "status": "evaluated"
   },
   "yushui2022/Moltskin-Browser": {

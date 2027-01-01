@@ -1,8 +1,151 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
   "title": "GitHub 开源雷达精选",
-  "date_modified": "2026-12-31T07:07:10Z",
+  "date_modified": "2027-01-01T07:29:49Z",
   "items": [
+    {
+      "id": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "title": "[7/10] soxoj/maigret (43142★)",
+      "content_text": "🕵️‍♂️ Collect a dossier on a person by username from 30K web | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "title": "[7/10] hatchet-dev/hatchet (8849★)",
+      "content_text": "🪓 An orchestration engine for background tasks, AI agents, a | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Go",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "title": "[7/10] OpenBMB/MiniCPM-o (28141★)",
+      "content_text": "See, listen, and speak while thinking and acting. | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "MakazhanAlpamys/Soup",
+      "url": "https://github.com/MakazhanAlpamys/Soup",
+      "title": "[7/10] MakazhanAlpamys/Soup (11503★)",
+      "content_text": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B m | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "title": "[7/10] ZhuLinsen/daily_stock_analysis (79259★)",
+      "content_text": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powere | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "title": "[7/10] huggingface/speech-to-speech (14405★)",
+      "content_text": "Build voice agents with open-source models | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "title": "[7/10] headroomlabs-ai/headroom (82876★)",
+      "content_text": "Compress tool outputs, logs, files, and RAG chunks before th | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "title": "[7/10] mvanhorn/last30days-skill (89220★)",
+      "content_text": "The #1 agentic social search engine. AI agent skill that res | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "title": "[7/10] l0ng-ai/openidea (18365★)",
+      "content_text": "Open-source IDE with a workspace for running coding agents i | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "TypeScript",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "nocobase/nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "title": "[7/10] nocobase/nocobase (25507★)",
+      "content_text": "NocoBase is the open-source foundation for building business | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "TypeScript",
+        "trending"
+      ]
+    },
+    {
+      "id": "nexu-io/openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "title": "[7/10] nexu-io/openmotion (21893★)",
+      "content_text": "The open-source Claude Motion & CapCut alternative. Turn a r | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "TypeScript",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "title": "[7/10] cloudflare/kitesurf (3388★)",
+      "content_text": "Kitesurf is an experimental browser engine that runs on Clou | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-01T07:29:40Z",
+      "tags": [
+        "TypeScript",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
     {
       "id": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
@@ -210,148 +353,6 @@
       "date_published": "2026-12-30T07:03:14Z",
       "tags": [
         "Python",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "title": "[7/10] Alishahryar1/free-claude-code (82814★)",
-      "content_text": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "trending"
-      ]
-    },
-    {
-      "id": "google/langextract",
-      "url": "https://github.com/google/langextract",
-      "title": "[7/10] google/langextract (40123★)",
-      "content_text": "A Python library for extracting structured information from  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "usestrix/strix",
-      "url": "https://github.com/usestrix/strix",
-      "title": "[7/10] usestrix/strix (83324★)",
-      "content_text": "Open-source AI penetration testing tool to find and fix your | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "ComposioHQ/awesome-claude-skills",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "title": "[7/10] ComposioHQ/awesome-claude-skills (82483★)",
-      "content_text": "A curated list of awesome Claude Skills, resources, and tool | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "trending"
-      ]
-    },
-    {
-      "id": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "title": "[7/10] 0x4m4/hexstrike-ai (17356★)",
-      "content_text": "HexStrike AI MCP Agents is an advanced MCP server that lets  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "title": "[7/10] MiniMax-AI/minimax-code (4498★)",
-      "content_text": "MiniMax Code: Delivering Intelligence Under Cost and Attenti | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "title": "[7/10] thisnick/agent-wechat (4346★)",
-      "content_text": "Open source WeChat client alternative for desktop, CLI, API  | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-29T07:35:14Z",
-      "tags": [
-        "Rust",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "title": "[7/10] BitterSecurity/Decepticon (28834★)",
-      "content_text": "Autonomous Hacking Agent for Red Team | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-29T07:35:14Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "Jakeschincariol/youtube-agent-skill",
-      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
-      "title": "[7/10] Jakeschincariol/youtube-agent-skill (12336★)",
-      "content_text": "Eleven Claude skills that run a YouTube channel: scripts off | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-29T07:35:14Z",
-      "tags": [
-        "Python",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "goldmansachs/gs-quant",
-      "url": "https://github.com/goldmansachs/gs-quant",
-      "title": "[7/10] goldmansachs/gs-quant (15268★)",
-      "content_text": "Python toolkit for quantitative finance | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-29T07:35:14Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "OpenBMB/VoxCPM",
-      "url": "https://github.com/OpenBMB/VoxCPM",
-      "title": "[7/10] OpenBMB/VoxCPM (45712★)",
-      "content_text": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-29T07:35:14Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "title": "[7/10] thesysdev/openui (28235★)",
-      "content_text": "The Open Standard for Generative UI | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-29T07:35:14Z",
-      "tags": [
-        "TypeScript",
         "MIT",
         "trending"
       ]
