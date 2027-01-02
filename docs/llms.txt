@@ -1,5 +1,89 @@
 # GitHub 开源雷达精选
-Updated: 2027-01-01T07:29:49Z
+Updated: 2027-01-02T06:57:38Z
+
+## t8y2/motty (7/10 | 7091★ | Go | Apache-2.0)
+- URL: https://github.com/t8y2/motty
+- 摘要: SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## AlexsJones/llmfit (7/10 | 42578★ | Rust | MIT)
+- URL: https://github.com/AlexsJones/llmfit
+- 摘要: Hundreds of models & providers. One command to find what run
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## google/osv-scanner (7/10 | 12738★ | Go | Apache-2.0)
+- URL: https://github.com/google/osv-scanner
+- 摘要: Vulnerability scanner written in Go which uses the data prov
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## LadybirdBrowser/ladybird (7/10 | 73712★ | Rust | BSD-2-Clause)
+- URL: https://github.com/LadybirdBrowser/ladybird
+- 摘要: Truly independent web browser
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: BSD-2-Clause
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## NVIDIA/SkillEvaluator (7/10 | 6053★ | Python | Apache-2.0)
+- URL: https://github.com/NVIDIA/SkillEvaluator
+- 摘要: Multi-tier framework for evaluating AI agent skills and plug
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## DavidHDev/react-bits (7/10 | 56937★ | JavaScript | Unknown)
+- URL: https://github.com/DavidHDev/react-bits
+- 摘要: The largest open-source library of animated, interactive, an
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## zhayujie/CowAgent (7/10 | 48684★ | Python | MIT)
+- URL: https://github.com/zhayujie/CowAgent
+- 摘要: Open-source personal AI assistant & Agent Harness. Plans tas
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## stanfordnlp/dspy (7/10 | 40172★ | Python | MIT)
+- URL: https://github.com/stanfordnlp/dspy
+- 摘要: DSPy: The framework for programming—not prompting—language m
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## awarexone/Agentic-Bug-Hunter (7/10 | 6474★ | Python | MIT)
+- URL: https://github.com/awarexone/Agentic-Bug-Hunter
+- 摘要: AI-powered bug bounty hunting toolkit that works with or wit
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## HarnessRouter/harnessrouter (7/10 | 4938★ | Python | Apache-2.0)
+- URL: https://github.com/HarnessRouter/harnessrouter
+- 摘要: HarnessRouter Community Edition: the self-hosted, Apache-2.0
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: Apache-2.0
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## 4gray/iptvnator (7/10 | 8289★ | TypeScript | MIT)
+- URL: https://github.com/4gray/iptvnator
+- 摘要: 📺 Cross-platform IPTV player application with multiple featu
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
+
+## ruvnet/ruflo (7/10 | 85970★ | TypeScript | MIT)
+- URL: https://github.com/ruvnet/ruflo
+- 摘要: 🌊 The original agent harness. Deploy intelligent multi-playe
+- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
+- MCP/API 就绪: 是 | 协议风险: MIT
+- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
 
 ## soxoj/maigret (7/10 | 43142★ | Python | MIT)
 - URL: https://github.com/soxoj/maigret
@@ -125,88 +209,4 @@ Updated: 2027-01-01T07:29:49Z
 - 摘要: Run and train LLMs and diffusion models locally. Supports GG
 - 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
 - MCP/API 就绪: 是 | 协议风险: Apache-2.0
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## earthtojake/text-to-cad (7/10 | 29645★ | Python | MIT)
-- URL: https://github.com/earthtojake/text-to-cad
-- 摘要: Design physical products with AI
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## NVIDIA/SkillSpector (7/10 | 31284★ | Python | Apache-2.0)
-- URL: https://github.com/NVIDIA/SkillSpector
-- 摘要: Security scanner for AI agent skills. Detect vulnerabilities
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: Apache-2.0
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## CopilotKit/OpenBot (7/10 | 17181★ | TypeScript | MIT)
-- URL: https://github.com/CopilotKit/OpenBot
-- 摘要: The open, self-hostable alternative to closed AI bots. Produ
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## morluto/rea (7/10 | 517583★ | TypeScript | MIT)
-- URL: https://github.com/morluto/rea
-- 摘要: Reverse engineer anything, Reimagine everything. RE anything
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## vercel-labs/skills (7/10 | 45860★ | TypeScript | MIT)
-- URL: https://github.com/vercel-labs/skills
-- 摘要: The open agent skills tool - npx skills
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## motiondivision/motion (7/10 | 37940★ | TypeScript | MIT)
-- URL: https://github.com/motiondivision/motion
-- 摘要: A modern animation library for React and JavaScript
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## shinyobjectz/raea (7/10 | 8297★ | TypeScript | Unknown)
-- URL: https://github.com/shinyobjectz/raea
-- 摘要: Render Anything Engine: tell your AI what to make. Videos, m
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## infiniflow/ragflow (7/10 | 96855★ | Go | Apache-2.0)
-- URL: https://github.com/infiniflow/ragflow
-- 摘要: RAGFlow is an agent-native database: a Retrieval-Augmented G
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: Apache-2.0
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## mattpocock/skills (7/10 | 361305★ | Shell | MIT)
-- URL: https://github.com/mattpocock/skills
-- 摘要: Skills for Real Engineers. Straight from my .agents director
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## pbakaus/impeccable (7/10 | 133285★ | Rust | Apache-2.0)
-- URL: https://github.com/pbakaus/impeccable
-- 摘要: The design vocabulary for your coding agent. Steer with poli
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: Apache-2.0
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## NousResearch/hermes-agent (7/10 | 277719★ | Python | Unknown)
-- URL: https://github.com/NousResearch/hermes-agent
-- 摘要: The agent that grows with you
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: 未识别许可证，接入前请人工核查
-- 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。
-
-## bytedance/deer-flow (7/10 | 87579★ | Python | MIT)
-- URL: https://github.com/bytedance/deer-flow
-- 摘要: An open-source long-horizon SuperAgent harness that research
-- 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。
-- MCP/API 就绪: 是 | 协议风险: MIT
 - 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。

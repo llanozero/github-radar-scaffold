@@ -1,8 +1,151 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
   "title": "GitHub 开源雷达精选",
-  "date_modified": "2027-01-01T07:29:49Z",
+  "date_modified": "2027-01-02T06:57:38Z",
   "items": [
+    {
+      "id": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "title": "[7/10] t8y2/motty (7091★)",
+      "content_text": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Go",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "title": "[7/10] AlexsJones/llmfit (42578★)",
+      "content_text": "Hundreds of models & providers. One command to find what run | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Rust",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "title": "[7/10] google/osv-scanner (12738★)",
+      "content_text": "Vulnerability scanner written in Go which uses the data prov | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Go",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "title": "[7/10] LadybirdBrowser/ladybird (73712★)",
+      "content_text": "Truly independent web browser | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Rust",
+        "BSD-2-Clause",
+        "trending"
+      ]
+    },
+    {
+      "id": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "title": "[7/10] NVIDIA/SkillEvaluator (6053★)",
+      "content_text": "Multi-tier framework for evaluating AI agent skills and plug | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "title": "[7/10] DavidHDev/react-bits (56937★)",
+      "content_text": "The largest open-source library of animated, interactive, an | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "JavaScript",
+        "trending"
+      ]
+    },
+    {
+      "id": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "title": "[7/10] zhayujie/CowAgent (48684★)",
+      "content_text": "Open-source personal AI assistant & Agent Harness. Plans tas | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "title": "[7/10] stanfordnlp/dspy (40172★)",
+      "content_text": "DSPy: The framework for programming—not prompting—language m | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "awarexone/Agentic-Bug-Hunter",
+      "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+      "title": "[7/10] awarexone/Agentic-Bug-Hunter (6474★)",
+      "content_text": "AI-powered bug bounty hunting toolkit that works with or wit | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Python",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "HarnessRouter/harnessrouter",
+      "url": "https://github.com/HarnessRouter/harnessrouter",
+      "title": "[7/10] HarnessRouter/harnessrouter (4938★)",
+      "content_text": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "Python",
+        "Apache-2.0",
+        "trending"
+      ]
+    },
+    {
+      "id": "4gray/iptvnator",
+      "url": "https://github.com/4gray/iptvnator",
+      "title": "[7/10] 4gray/iptvnator (8289★)",
+      "content_text": "📺 Cross-platform IPTV player application with multiple featu | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
+    {
+      "id": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "title": "[7/10] ruvnet/ruflo (85970★)",
+      "content_text": "🌊 The original agent harness. Deploy intelligent multi-playe | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
+      "date_published": "2027-01-02T06:57:31Z",
+      "tags": [
+        "TypeScript",
+        "MIT",
+        "trending"
+      ]
+    },
     {
       "id": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
@@ -212,148 +355,6 @@
       "tags": [
         "Python",
         "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "earthtojake/text-to-cad",
-      "url": "https://github.com/earthtojake/text-to-cad",
-      "title": "[7/10] earthtojake/text-to-cad (29645★)",
-      "content_text": "Design physical products with AI | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-31T07:07:02Z",
-      "tags": [
-        "Python",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "NVIDIA/SkillSpector",
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "title": "[7/10] NVIDIA/SkillSpector (31284★)",
-      "content_text": "Security scanner for AI agent skills. Detect vulnerabilities | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-31T07:07:02Z",
-      "tags": [
-        "Python",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "title": "[7/10] CopilotKit/OpenBot (17181★)",
-      "content_text": "The open, self-hostable alternative to closed AI bots. Produ | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-31T07:07:02Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "title": "[7/10] morluto/rea (517583★)",
-      "content_text": "Reverse engineer anything, Reimagine everything. RE anything | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-31T07:07:02Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "vercel-labs/skills",
-      "url": "https://github.com/vercel-labs/skills",
-      "title": "[7/10] vercel-labs/skills (45860★)",
-      "content_text": "The open agent skills tool - npx skills | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-31T07:07:02Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "motiondivision/motion",
-      "url": "https://github.com/motiondivision/motion",
-      "title": "[7/10] motiondivision/motion (37940★)",
-      "content_text": "A modern animation library for React and JavaScript | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-31T07:07:02Z",
-      "tags": [
-        "TypeScript",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "title": "[7/10] shinyobjectz/raea (8297★)",
-      "content_text": "Render Anything Engine: tell your AI what to make. Videos, m | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "TypeScript",
-        "trending"
-      ]
-    },
-    {
-      "id": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "title": "[7/10] infiniflow/ragflow (96855★)",
-      "content_text": "RAGFlow is an agent-native database: a Retrieval-Augmented G | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Go",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "title": "[7/10] mattpocock/skills (361305★)",
-      "content_text": "Skills for Real Engineers. Straight from my .agents director | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Shell",
-        "MIT",
-        "trending"
-      ]
-    },
-    {
-      "id": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "title": "[7/10] pbakaus/impeccable (133285★)",
-      "content_text": "The design vocabulary for your coding agent. Steer with poli | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Rust",
-        "Apache-2.0",
-        "trending"
-      ]
-    },
-    {
-      "id": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "title": "[7/10] NousResearch/hermes-agent (277719★)",
-      "content_text": "The agent that grows with you | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "trending"
-      ]
-    },
-    {
-      "id": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "title": "[7/10] bytedance/deer-flow (87579★)",
-      "content_text": "An open-source long-horizon SuperAgent harness that research | 架构适配: 未配置 LLM_API_KEY，已按关键词启发式粗评。 | 接入建议: 配置 LLM_API_KEY 后可自动生成针对性隔离与接入方案。",
-      "date_published": "2026-12-30T07:03:14Z",
-      "tags": [
-        "Python",
-        "MIT",
         "trending"
       ]
     }
